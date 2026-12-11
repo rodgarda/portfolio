@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Portfolio profesional: formación, cursos, aptitudes, experiencia y reconocimientos.">
+<meta name="theme-color" content="#101827">
+<title>Formación y aptitudes | David Rodríguez García</title>
+<style>
+:root{--bg:#0b1220;--panel:#121e30;--panel2:#17263b;--text:#edf3fb;--muted:#a9b8cb;--line:#263950;--accent:#59b7ff;--accent2:#8b9cff;--good:#5bd6ad;--shadow:0 16px 40px #0003}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 15% 0%,#18304c 0,transparent 36%),var(--bg);color:var(--text);font:16px/1.55 Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+a{color:inherit}.wrap{width:min(1160px,calc(100% - 36px));margin:auto}
+header{padding:56px 0 34px;border-bottom:1px solid var(--line)}.eyebrow{color:var(--accent);font-weight:750;letter-spacing:.13em;text-transform:uppercase;font-size:.76rem}
+h1{font-size:clamp(2.1rem,5vw,4rem);line-height:1.04;margin:.55rem 0 1rem;letter-spacing:-.045em}h2{font-size:1.55rem;margin:0 0 8px}h3{margin:0 0 5px;font-size:1.02rem}
+.lead{max-width:760px;color:var(--muted);font-size:1.08rem}.tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:22px}.tag{border:1px solid #35516f;background:#15263a;padding:6px 11px;border-radius:999px;color:#cfe8ff;font-size:.82rem}
+nav{display:flex;gap:18px;flex-wrap:wrap;padding:16px 0;color:var(--muted);font-size:.92rem}nav a{text-decoration:none}nav a:hover{color:var(--accent)}
+section{padding:32px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:16px;margin-bottom:18px}.sub{color:var(--muted);margin:0}
+.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:13px}.metric,.panel,.item{background:linear-gradient(145deg,var(--panel),#101a2a);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow)}
+.metric{padding:19px}.metric strong{display:block;font-size:2rem;line-height:1.2;color:var(--accent)}.metric span{color:var(--muted);font-size:.88rem}
+.panel{padding:20px}.toolbar{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0}.field{background:#0d1828;color:var(--text);border:1px solid #354b65;border-radius:10px;padding:11px 12px;font:inherit;min-width:0}.field:focus{outline:2px solid #59b7ff88;border-color:var(--accent)}input[type=search]{flex:1;min-width:210px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.item{padding:16px;box-shadow:none}.item-top{display:flex;justify-content:space-between;gap:12px;align-items:start}.item p{color:var(--muted);margin:7px 0 0;font-size:.9rem}.pill{white-space:nowrap;color:#c6e7ff;background:#18344e;border-radius:999px;padding:4px 9px;font-size:.78rem}.meta{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px;color:var(--muted);font-size:.8rem}
+.calc{display:grid;grid-template-columns:1.1fr .9fr;gap:14px}.control-row{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}.control-row:last-child{border:0}.control-row label{color:var(--muted)}.control-row input{width:105px}.result{background:linear-gradient(135deg,#14324b,#1a2c4b);border:1px solid #315779;border-radius:14px;padding:20px;margin-top:15px}.result strong{font-size:2.5rem;color:var(--good);display:block}.note{font-size:.84rem;color:var(--muted);margin-top:12px}
+.aptitude{display:grid;grid-template-columns:1fr auto;gap:10px;align-items:center}.aptitude select{width:100px}.area-title{grid-column:1/-1;color:var(--accent);font-size:.83rem;text-transform:uppercase;letter-spacing:.08em;margin:15px 0 0}
+.progress{height:7px;background:#263a51;border-radius:10px;overflow:hidden;margin-top:9px}.progress span{display:block;height:100%;background:linear-gradient(90deg,var(--accent),var(--good))}
+button{border:1px solid #3b6386;background:#173650;color:var(--text);padding:10px 14px;border-radius:10px;font:inherit;cursor:pointer}button:hover{background:#214a6c}.secondary{background:transparent}
+footer{border-top:1px solid var(--line);padding:28px 0 42px;color:var(--muted);font-size:.85rem}
+.empty{padding:24px;color:var(--muted);text-align:center;grid-column:1/-1}
+@media(max-width:760px){.metrics{grid-template-columns:repeat(2,1fr)}.calc{grid-template-columns:1fr}.grid{grid-template-columns:1fr}.section-head{align-items:start;flex-direction:column}}
+@media(max-width:420px){.metrics{grid-template-columns:1fr 1fr}.metric{padding:14px}.metric strong{font-size:1.6rem}.wrap{width:min(100% - 24px,1160px)}}
+@media print{body{background:white;color:#111}.panel,.metric,.item{box-shadow:none;background:white;border-color:#ccc;color:#111}.sub,.item p,.metric span,.note,footer{color:#444}nav,.toolbar,button{display:none}.pill,.tag{color:#111;background:#eee;border-color:#ccc}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="eyebrow">Portfolio profesional · Formación continua</div>
+  <h1 id="personName">David Rodríguez García</h1>
+  <p class="lead">Analista y desarrollador. Experiencia en desarrollo de aplicaciones, gestión tecnológica, sistemas y seguridad de la información.</p>
+  <div class="tags"><span class="tag">Desarrollo de software</span><span class="tag">Bases de datos</span><span class="tag">Sistemas y redes</span><span class="tag">Ciberseguridad</span><span class="tag">Gestión de proyectos</span></div>
+</header>
+<nav><a href="#resumen">Resumen</a><a href="#cursos">Cursos</a><a href="#aptitudes">Aptitudes</a><a href="#calculadora">Calculadora</a><a href="#trayectoria">Trayectoria</a></nav>
+
+<section id="resumen">
+ <div class="section-head"><div><h2>Resumen de formación</h2><p class="sub">Indicadores calculados a partir de los registros incluidos en el portfolio.</p></div><button class="secondary" onclick="window.print()">Imprimir / guardar PDF</button></div>
+ <div class="metrics">
+  <div class="metric"><strong id="courseCount">—</strong><span>Cursos registrados</span></div>
+  <div class="metric"><strong id="totalHours">—</strong><span>Horas de formación</span></div>
+  <div class="metric"><strong id="aptCount">—</strong><span>Aptitudes registradas</span></div>
+  <div class="metric"><strong id="yearsCount">—</strong><span>Años con formación</span></div>
+ </div>
+</section>
+
+<section id="cursos">
+ <div class="section-head"><div><h2>Formación y cursos</h2><p class="sub">Listado filtrable por texto y año.</p></div></div>
+ <div class="toolbar"><input id="courseSearch" class="field" type="search" placeholder="Buscar curso..."><select id="yearFilter" class="field"><option value="">Todos los años</option></select><select id="sortCourses" class="field"><option value="year-desc">Año: más reciente</option><option value="year-asc">Año: más antiguo</option><option value="hours-desc">Más horas</option><option value="name">Nombre</option></select></div>
+ <div class="grid" id="courseList"></div>
+</section>
+
+<section id="aptitudes">
+ <div class="section-head"><div><h2>Aptitudes y conocimientos</h2><p class="sub">Puedes autoevaluar cada aptitud. La valoración se guarda en este navegador.</p></div><button class="secondary" id="resetRatings">Restablecer valoraciones</button></div>
+ <div class="toolbar"><input id="aptSearch" class="field" type="search" placeholder="Buscar aptitud..."><select id="areaFilter" class="field"><option value="">Todas las áreas</option></select></div>
+ <div class="panel"><div id="aptitudeList"></div></div>
+</section>
+
+<section id="calculadora">
+ <div class="section-head"><div><h2>Calculadora de formación y aptitudes</h2><p class="sub">Cálculo orientativo y configurable; no representa baremos oficiales de méritos.</p></div></div>
+ <div class="calc">
+  <div class="panel">
+   <h3>Parámetros de cálculo</h3>
+   <div class="control-row"><label for="pointsPerTen">Puntos por cada 10 horas de curso</label><input class="field" id="pointsPerTen" type="number" min="0" step=".1" value="1"></div>
+   <div class="control-row"><label for="courseWeight">Peso de formación (%)</label><input class="field" id="courseWeight" type="number" min="0" max="100" step="5" value="60"></div>
+   <div class="control-row"><label for="aptWeight">Peso de aptitudes (%)</label><input class="field" id="aptWeight" type="number" min="0" max="100" step="5" value="40"></div>
+   <p class="note">La formación se convierte en una escala de 0 a 100 usando como referencia las horas objetivo indicadas. Las aptitudes se valoran de 0 a 5.</p>
+   <div class="control-row"><label for="targetHours">Horas objetivo para alcanzar 100</label><input class="field" id="targetHours" type="number" min="1" step="10" value="1500"></div>
+  </div>
+  <div class="panel">
+   <h3>Resultado estimado</h3>
+   <div class="result"><span class="sub">Puntuación ponderada</span><strong id="overallScore">—</strong><span class="sub">sobre 100 puntos</span></div>
+   <div class="control-row"><label>Puntuación de formación</label><b id="courseScore">—</b></div>
+   <div class="control-row"><label>Valoración media de aptitudes</label><b id="aptScore">—</b></div>
+   <div class="control-row"><label>Puntos de formación según coeficiente</label><b id="rawPoints">—</b></div>
+   <p class="note" id="calcMessage">Ajusta los parámetros para adaptar el cálculo a tus criterios.</p>
+  </div>
+ </div>
+</section>
+
+<section id="trayectoria">
+ <div class="section-head"><div><h2>Trayectoria complementaria</h2><p class="sub">Titulaciones, jornadas y reconocimientos registrados.</p></div></div>
+ <div class="grid">
+  <div class="panel"><h3>Titulaciones</h3><div id="educationList"></div></div>
+  <div class="panel"><h3>Reconocimientos</h3><div id="awardList"></div></div>
+  <div class="panel"><h3>Jornadas y comunicaciones</h3><div id="eventList"></div></div>
+ </div>
+</section>
+<footer>Portfolio de David Rodríguez García · Datos de formación y aptitudes facilitados por el titular. Las valoraciones de aptitudes son autoevaluaciones editables.</footer>
+</div>
+<script>
+const DATA = {"aptitudes": [{"Area": "Formacion", "Descripcion": "Mas de 250 horas de docencia", "Id": "0", "Imagen": "docencia"}, {"Area": "Desarrollo", "Descripcion": "Visual Basic 6", "Id": "1", "Imagen": "vb6"}, {"Area": "Base de Datos", "Descripcion": "Mysql", "Id": "2", "Imagen": "mysql"}, {"Area": "Base de Datos", "Descripcion": "Oracle 11g", "Id": "3", "Imagen": "oracle"}, {"Area": "Desarrollo", "Descripcion": "Html", "Id": "4", "Imagen": "html"}, {"Area": "Desarrollo", "Descripcion": "Sqldeveloper", "Id": "5", "Imagen": "sqldeveloper"}, {"Area": "Comunicaciones", "Descripcion": "Telefonia Ip", "Id": "6", "Imagen": "voip"}, {"Area": "Gestion", "Descripcion": "Capacidad de Gestión", "Id": "7", "Imagen": "gestion"}, {"Area": "Desarrollo", "Descripcion": "Gestión de Proyectos", "Id": "8", "Imagen": "proyectos"}, {"Area": "Gestion", "Descripcion": "Gestión de Procesos", "Id": "9", "Imagen": "procesos"}, {"Area": "Desarrollo", "Descripcion": "Analisis de Desarrollos", "Id": "10", "Imagen": "analisis"}, {"Area": "Desarrollo", "Descripcion": "CSS", "Id": "11", "Imagen": "html"}, {"Area": "Desarrollo", "Descripcion": "Javascript", "Id": "12", "Imagen": "js"}, {"Area": "Desarrollo", "Descripcion": "NodeJs", "Id": "13", "Imagen": "node"}, {"Area": "Desarrollo", "Descripcion": "Api Rest", "Id": "14", "Imagen": "api"}, {"Area": "Desarrollo", "Descripcion": "Angular", "Id": "15", "Imagen": "angular"}, {"Area": "Desarrollo", "Descripcion": "Asp Classic", "Id": "16", "Imagen": "aspclassic"}, {"Area": "Windows 10", "Descripcion": "Windows 10", "Id": "17", "Imagen": "win10"}, {"Area": "Ofimática", "Descripcion": "Microsoft Excel", "Id": "18", "Imagen": "excel"}, {"Area": "Ofimática", "Descripcion": "Microsoft Access", "Id": "19", "Imagen": "access"}, {"Area": "Ofimática", "Descripcion": "Microsoft Word", "Id": "20", "Imagen": "word"}, {"Area": "Ofimática", "Descripcion": "Microsoft Powerpoint", "Id": "21", "Imagen": "powerpoint"}, {"Area": "Desarrollo", "Descripcion": "Juegos", "Id": "22", "Imagen": "pengui"}, {"Area": "Desarrollo", "Descripcion": "Typescript", "Id": "23", "Imagen": "typescript"}, {"Area": "Desarrollo", "Descripcion": "Scrum", "Id": "24", "Imagen": "scrum"}, {"Area": "Desarrollo", "Descripcion": "design thinking", "Id": "25", "Imagen": "desing-thinking"}, {"Area": "Gestion", "Descripcion": "Método Lean", "Id": "26", "Imagen": "lean"}, {"Area": "Gestion", "Descripcion": "Aritmetica", "Id": "27", "Imagen": "trucos_aritmetica"}, {"Area": "Gestion", "Descripcion": "Mapas Mentales", "Id": "28", "Imagen": "mapas_metales"}, {"Area": "Gestion", "Descripcion": "Bussines English", "Id": "29", "Imagen": "Bussines_english"}, {"Area": "Gestion", "Descripcion": "Mejora Disciplina", "Id": "30", "Imagen": "disciplina"}, {"Area": "Gestion", "Descripcion": "Seguridad Informacion", "Id": "31", "Imagen": "seguridad_info"}, {"Area": "Gestion", "Descripcion": "Toma de decisiones", "Id": "32", "Imagen": "toma_decisiones"}, {"Area": "Gestion", "Descripcion": "RGPD", "Id": "33", "Imagen": "rgpd"}, {"Area": "Gestion", "Descripcion": "Teletrabajo y equipos virtuales", "Id": 34, "Imagen": "teletrabajo"}, {"Area": "Gestion", "Descripcion": "Microsoft 365 Teams", "Id": 35, "Imagen": "teams"}, {"Area": "Desarrollo", "Descripcion": "Inteligencia Artificial", "Id": 36, "Imagen": "ia"}, {"Area": "Formacion", "Descripcion": "Cisco Networking Basics ", "Id": 37, "Imagen": "networking_basics"}, {"Area": "Seguridad", "Descripcion": "Cisco Introduction to Cybersecurity", "Id": 38, "Imagen": "cybersecurity"}, {"Area": "Seguridad", "Descripcion": "Networking Devices and Initial Configuration", "Id": 39, "Imagen": "cisconetworking"}, {"Area": "Seguridad", "Descripcion": "Network Defense", "Id": 40, "Imagen": "Network_defense"}, {"Area": "Desarrollo", "Descripcion": "Python", "Id": 41, "Imagen": "python"}, {"Area": "Seguridad", "Descripcion": "Endpoint Security", "Id": 42, "Imagen": "Endpoint_sec"}, {"Area": "Seguridad", "Descripcion": "Cyber Threat Management", "Id": 43, "Imagen": "Cthreat"}, {"Area": "Seguridad", "Descripcion": "Ethical Hacker", "Id": 44, "Imagen": "Ethical_hack"}], "cursos": [{"Anno": "2001", "Curso": "Curso de Programación en Web", "Horas": "51", "Id": "0", "Imagen": "Programacion_Web_2001"}, {"Anno": "2003", "Curso": "Curso de Administración de Oracle 9i", "Horas": "10", "Id": "1", "Imagen": "Oracle_9i_2003"}, {"Anno": "2004", "Curso": "Curso Active directory", "Horas": "5", "Id": "2", "Imagen": "ad_2004"}, {"Anno": "2014", "Curso": "Curso de Administracion de Sistemas Gestores de Bases de datos Oracle y Sql Server", "Horas": "70", "Id": "3", "Imagen": "sqlserver_Oracle_2004"}, {"Anno": "2007", "Curso": "Curso de Plataforma Java más ECHO2", "Horas": "33", "Id": "4", "Imagen": "java_2007"}, {"Anno": "2007", "Curso": "Curso FC-2007/025 Base de datos oracle", "Horas": "25", "Id": "5", "Imagen": "Oracle_10g"}, {"Anno": "2007", "Curso": "Curso Sistema Operativo Linux", "Horas": "21", "Id": "6", "Imagen": "Linux_2017"}, {"Anno": "2008", "Curso": "Jornadas de LDAP", "Horas": "24", "Id": "7", "Imagen": "ldap_2008"}, {"Anno": "2009", "Curso": "Curso Curso VBA para Excel", "Horas": "30", "Id": "8", "Imagen": "vba_excel_2009"}, {"Anno": "2009", "Curso": "Curso de Html Dinámico", "Horas": "30", "Id": "9", "Imagen": "dhtml_2009"}, {"Anno": "2010", "Curso": "Curso RED HAT", "Horas": "28", "Id": "10", "Imagen": "redhat_2010"}, {"Anno": "2010", "Curso": "Curso PLSQL", "Horas": "28", "Id": "11", "Imagen": "plsql_2010"}, {"Anno": "2013", "Curso": "Introduccion a IHE", "Horas": "6", "Id": "12", "Imagen": "ihe_2013"}, {"Anno": "2013", "Curso": "Introducción al Desarrollo en Punto Net", "Horas": "5", "Id": "13", "Imagen": "introPnet_2013"}, {"Anno": "2013", "Curso": "Testing en Aplicaciones .NET", "Horas": "5", "Id": "14", "Imagen": "testingPnet_2013"}, {"Anno": "2013", "Curso": "Mejores Prácticas y Productividad con .NET", "Horas": "5", "Id": "15", "Imagen": "buenaspracticasPnet_2013"}, {"Anno": "2013", "Curso": "Talleres Prácticos de Introduccián al Desarrollo en .NET", "Horas": "16", "Id": "16", "Imagen": "tallerPnet_2013"}, {"Anno": "2013", "Curso": "Desarrollo Web en ASP.NET", "Horas": "24", "Id": "17", "Imagen": "webasp_2013"}, {"Anno": "2013", "Curso": "Introducción al acceso de datos con Entity Framework", "Horas": "10", "Id": "18", "Imagen": "entityFram_2013"}, {"Anno": "2013", "Curso": "Introducción a los fundamentos de trabajo en Equipo con Team Foundation Server", "Horas": "7", "Id": "19", "Imagen": "tfs_2013"}, {"Anno": "2013", "Curso": "Introducción a los Patrones de Arquitectura y Patrones de Diseño", "Horas": "10", "Id": "20", "Imagen": "patrones_2013"}, {"Anno": "2013", "Curso": "Gestión de Código Fuente con Team Foundation Server", "Horas": "6", "Id": "21", "Imagen": "tfs_2013"}, {"Anno": "2013", "Curso": "Introduccion a Windows Communication Foundation", "Horas": "10", "Id": "22", "Imagen": "wcf_2013"}, {"Anno": "2015", "Curso": "Curso de Bootstrap", "Horas": "23", "Id": "23", "Imagen": "bootstrap_2015"}, {"Anno": "2016", "Curso": "Curso de Javascript ( Horas)", "Horas": "9", "Id": "24", "Imagen": "js_2016"}, {"Anno": "2017", "Curso": "Lenguaje Informático: PYTHON MAS WEB2PY", "Horas": "10", "Id": "25", "Imagen": "w2py_2017"}, {"Anno": "2018", "Curso": "Lenguaje Informático: PYTHON MAS WEB2PY", "Horas": "9", "Id": "26", "Imagen": "w2py_2017"}, {"Anno": "2018", "Curso": "FIRMA ELECTRONICA SATURNO (3 Horas)", "Horas": "3", "Id": "27", "Imagen": "firma_2018"}, {"Anno": "2018", "Curso": "2018PFC094 - COMUNICACIÓN DIGITAL Y DISPOSITIVOS MÓVILES", "Horas": "30", "Id": "28", "Imagen": "comdig_2018"}, {"Anno": "2018", "Curso": "2018PFC091 - RECURSOS Y SERVICIOS DE LA WEB 2.0", "Horas": "35", "Id": "29", "Imagen": "web20_2018"}, {"Anno": "2019", "Curso": "2019PFC094 - SEGURIDAD EN INTERNET: CONSEJOS Y HERRAMIENTAS", "Horas": "20", "Id": "30", "Imagen": "seg_int_2019"}, {"Anno": "2019", "Curso": "2019FYM044 - ASP.NET 2017", "Horas": "120", "Id": "31", "Imagen": "asp_net_2019"}, {"Anno": "2019", "Curso": "2019FYM047 - Iniciación al desarrollo de aplicaciones móviles con PhoneGap", "Horas": "40", "Id": "32", "Imagen": "phonegap_2019"}, {"Anno": "2019", "Curso": "Curso ASP.Net Core", "Horas": "60", "Id": "33", "Imagen": "netcore_2019"}, {"Anno": "2020", "Curso": "Claves para Dominar JavaScript", "Horas": "25", "Id": "34", "Imagen": "javascript_2020"}, {"Anno": "2020", "Curso": "Introducción a los Servicios Web", "Horas": "25", "Id": "35", "Imagen": "serviciosweb_2020"}, {"Anno": 2021, "Curso": "Webpack", "Horas": 15, "Id": 36, "Imagen": "webpack_2021"}, {"Anno": 2021, "Curso": "Desarrollo en Angular con Typescript", "Horas": 30, "Id": 37, "Imagen": "angular_2021"}, {"Anno": 2021, "Curso": "WSO2_ENTERPRISE", "Horas": 35, "Id": 38, "Imagen": "wso2_2021"}, {"Anno": 2021, "Curso": "Google Drive Avanzado", "Horas": 35, "Id": 39, "Imagen": "gdriveavan"}, {"Anno": 2020, "Curso": "Formación Eclipse", "Horas": 6, "Id": 40, "Imagen": "eclipse"}, {"Anno": 2021, "Curso": "Habilidades Personales, Competencias Digitales y Gestión de Equipos ", "Horas": 64, "Id": 41, "Imagen": "goodhabitz"}, {"Anno": 2022, "Curso": "Digitalización aplicada al sector productivo ", "Horas": 30, "Id": 42, "Imagen": "digitalizacion_2022"}, {"Anno": 2022, "Curso": "Gestión de la Seguridad Informática de la Empresa", "Horas": 100, "Id": 43, "Imagen": "seguridad_informatica_2022"}, {"Anno": 2022, "Curso": "Testing en Javascript", "Horas": 30, "Id": 44, "Imagen": "testingJs_2022"}, {"Anno": 2023, "Curso": "Business Intelligence", "Horas": 30, "Id": 45, "Imagen": "businnesInt"}, {"Anno": 2023, "Curso": "Planificación de la seguridad informática de la empresa", "Horas": 80, "Id": 46, "Imagen": "Seginfempresa_2023"}, {"Anno": 2026, "Curso": "Esquema Nacional de Seguridad", "Horas": 30, "Id": 47, "Imagen": "ens"}, {"Anno": 2026, "Curso": "Herramientas Ágiles para Optimizar Gestión de  Proyectos de Digitalización con IA", "Horas": 30, "Id": 48, "Imagen": "proy_ia"}], "equipo": [{"frase": "Give me a grid and I'll move the world", "nombre": "David Rodríguez García", "subtitulo": "Analyst and Developer. ICT Expert", "twitter": "@ellisensiado", "url": "https://firebasestorage.googleapis.com/v0/b/angular-portfolio-bb9c7.appspot.com/o/team1.png?alt=media&token=b84b08ba-f9fb-481a-b350-b4ab527c8c17"}], "jornadas": [{"Año": "2003", "Descripción": "Jornadas de Atención Primaria", "Id": 0, "Lugar": "Palencia"}, {"Año": "2006", "Descripción": "Presentación del poster “Desarrollo de un aplicación informatica para el seguimiento  y análisis del consumo de productos sanitarios de las residencias de ancianos en un area de salud” en la “VIII jornadas de Gestion y Evaluación de Costes Sanitarios”", "Id": 1, "Lugar": "Salamanca"}, {"Año": "2007", "Descripción": "Presentación del poster “Coordinación de la atención urgente entre atención primaria y el hospital de referencia”.", "Id": 2, "Lugar": "Roquetas de Maren el XV congreso hospitales"}, {"Año": 2013, "Descripción": "Presentación Poster: Proyecto Alma: Algo más que Gestión horaria", "Id": 3, "Lugar": "Premios Profesor Barea"}, {"Año": "2019", "Descripción": "Partipacion en la comunicación oral titulada : Evolución de la Coordinación de Atención urgente entre un punto de Atención Continuada de Atención Primaria de Ambito Urbano y el hospital de referencia. ", "Id": 4, "Lugar": "Cáceres en el 16 Congreso nacional de Hospitales"}, {"Año": "2017", "Descripción": "Jornadas \"Primer Workshop de Recursos Humanos en la Sanidad", "Id": 5, "Lugar": "Palencia"}], "reconocimientos": [{"Anno": "2013", "Descripcion": "V Premios Sanitaria 2000 a la Sanidad en Castilla y León Sanitaria 2000 Premiado en la categoria \"Aportación Tecnológica\" por el programa Crono", "Id": 0, "Lugar": "Valladolid"}, {"Anno": "2014", "Descripcion": "Premio especial 2013 a la innovación por el trabajo “Proyecto Alma, algo más que gestión horaria”", "Id": 1, "Lugar": "Palencia"}, {"Anno": "2014", "Descripcion": "Publicación Artículo  “Proyecto Alma, algo más que gestión horaria” en la revista Gestión y Evaluación de Costes Sanitarios de la Fundación Signo. Vol15 - Numero3 - Julio-Septiembre 2017; ISSN: 1577-3558", "Id": 2, "Lugar": "Madrid"}], "titulacion": [{"Estudios": "Titulo de gradudado escolar", "Fechas": "1986-1994", "Id": 0, "Lugar": "C.P.C Conde de Vallellano Ampudia (Palencia)"}, {"Estudios": "Titulo de graduado en educación secundaria", "Fechas": "1994-1996", "Id": 1, "Lugar": "I. E.S Trinidad Arroyo (Palencia)"}, {"Estudios": "Titulo de Bachiller en la modalidad de Tecnología", "Fechas": "1996-1998", "Id": 2, "Lugar": "I. E.S Trinidad Arroyo (Palencia)"}, {"Estudios": "Titulo de Técnico Superor en Sistemas de Telecomunicaciones e Informáticos", "Fechas": "1998-2000", "Id": 3, "Lugar": "I. E.S Trinidad Arroyo (Palencia)"}, {"Estudios": "Titulo de Técnico Superior en Desarrollo de Aplicaciones informáticas", "Fechas": "2000-2002", "Id": 4, "Lugar": "Centro de Estudios Técnicos (Palencia)"}]};
+const $ = id => document.getElementById(id);
+const fmt = n => new Intl.NumberFormat('es-ES',{maximumFractionDigits:1}).format(n);
+const hours = DATA.cursos.reduce((s,c)=>s+(Number(c.Horas)||0),0);
+const years = [...new Set(DATA.cursos.map(c=>String(c.Anno)))].sort();
+$('courseCount').textContent=DATA.cursos.length;
+$('totalHours').textContent=fmt(hours);
+$('aptCount').textContent=DATA.aptitudes.length;
+$('yearsCount').textContent=years.length;
+years.slice().reverse().forEach(y=>$('yearFilter').add(new Option(y,y)));
+[...new Set(DATA.aptitudes.map(a=>a.Area))].sort().forEach(a=>$('areaFilter').add(new Option(a,a)));
+
+function renderCourses(){
+ const q=$('courseSearch').value.toLowerCase(), y=$('yearFilter').value, sort=$('sortCourses').value;
+ let list=DATA.cursos.filter(c=>(!y||String(c.Anno)===y)&&(`${c.Curso} ${c.Anno} ${c.Horas}`.toLowerCase().includes(q)));
+ list.sort((a,b)=>sort==='year-asc'?Number(a.Anno)-Number(b.Anno):sort==='hours-desc'?Number(b.Horas)-Number(a.Horas):sort==='name'?a.Curso.localeCompare(b.Curso,'es'):Number(b.Anno)-Number(a.Anno));
+ $('courseList').innerHTML=list.length?list.map(c=>`<article class="item"><div class="item-top"><h3>${esc(c.Curso)}</h3><span class="pill">${esc(c.Anno)}</span></div><div class="meta"><span>◷ ${fmt(Number(c.Horas)||0)} horas</span></div></article>`).join(''):'<div class="empty">No hay cursos que coincidan con la búsqueda.</div>';
+}
+const ratingKey='portfolio_aptitude_ratings_v1';
+function getRatings(){try{return JSON.parse(localStorage.getItem(ratingKey)||'{}')}catch(e){return {}}}
+function renderAptitudes(){
+ const q=$('aptSearch').value.toLowerCase(), area=$('areaFilter').value, ratings=getRatings();
+ const list=DATA.aptitudes.filter(a=>(!area||a.Area===area)&&(`${a.Descripcion} ${a.Area}`.toLowerCase().includes(q)));
+ let last='';
+ $('aptitudeList').innerHTML=list.map(a=>{
+  const id=String(a.Id), value=ratings[id]??0, heading=last!==a.Area?`<div class="area-title">${esc(a.Area)}</div>`:'';
+  last=a.Area;
+  return `${heading}<div class="control-row aptitude"><div><b>${esc(a.Descripcion)}</b><div class="progress"><span style="width:${value*20}%"></span></div></div><select class="field rating" data-id="${esc(id)}" aria-label="Nivel de ${esc(a.Descripcion)}">${[0,1,2,3,4,5].map(n=>`<option value="${n}" ${Number(value)===n?'selected':''}>${n===0?'Sin valorar':n+'/5'}</option>`).join('')}</select></div>`;
+ }).join('')||'<div class="empty">No hay aptitudes que coincidan.</div>';
+ document.querySelectorAll('.rating').forEach(el=>el.addEventListener('change',e=>{const r=getRatings();r[e.target.dataset.id]=Number(e.target.value);localStorage.setItem(ratingKey,JSON.stringify(r));renderAptitudes();calculate()}));
+}
+function calculate(){
+ const per10=Math.max(0,Number($('pointsPerTen').value)||0), target=Math.max(1,Number($('targetHours').value)||1);
+ let cw=Math.max(0,Math.min(100,Number($('courseWeight').value)||0)), aw=Math.max(0,Math.min(100,Number($('aptWeight').value)||0));
+ const sum=cw+aw; if(sum===0){$('overallScore').textContent='0';return}
+ const courseNorm=Math.min(100,(hours/target)*100);
+ const ratings=Object.values(getRatings()), aptAvg=ratings.length?ratings.reduce((a,b)=>a+b,0)/ratings.length:0;
+ const aptNorm=aptAvg/5*100;
+ const score=(courseNorm*cw+aptNorm*aw)/sum;
+ $('courseScore').textContent=fmt(courseNorm)+'/100';
+ $('aptScore').textContent=fmt(aptAvg)+'/5 ('+fmt(aptNorm)+'/100)';
+ $('rawPoints').textContent=fmt(hours/10*per10);
+ $('overallScore').textContent=fmt(score);
+ $('calcMessage').textContent=`Ponderación normalizada: formación ${fmt(cw/sum*100)} % · aptitudes ${fmt(aw/sum*100)} %. Se han incluido ${ratings.length} aptitudes valoradas.`;
+}
+function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function simpleList(id,arr,title,desc){$(id).innerHTML=arr.map(x=>`<div class="control-row" style="display:block"><b>${esc(title(x))}</b><div class="note">${esc(desc(x))}</div></div>`).join('')}
+simpleList('educationList',DATA.titulacion,x=>x.Estudios,x=>`${x.Fechas} · ${x.Lugar}`);
+simpleList('awardList',DATA.reconocimientos,x=>x.Descripcion,x=>`${x.Anno} · ${x.Lugar}`);
+simpleList('eventList',DATA.jornadas,x=>x.Descripción,x=>`${x.Año} · ${x.Lugar}`);
+['courseSearch','yearFilter','sortCourses'].forEach(id=>$(id).addEventListener(id==='courseSearch'?'input':'change',renderCourses));
+['aptSearch','areaFilter'].forEach(id=>$(id).addEventListener(id==='aptSearch'?'input':'change',renderAptitudes));
+['pointsPerTen','courseWeight','aptWeight','targetHours'].forEach(id=>$(id).addEventListener('input',calculate));
+$('resetRatings').addEventListener('click',()=>{if(confirm('¿Quieres borrar todas las autoevaluaciones guardadas en este navegador?')){localStorage.removeItem(ratingKey);renderAptitudes();calculate()}});
+renderCourses();renderAptitudes();calculate();
+</script>
+</body></html>
